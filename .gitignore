@@ -1,0 +1,22 @@
+# 环境变量（API密钥）
+.env
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 私聊数据（隐私）
+input/
+
+# 输出结果（隐私）
+output/
+
+# 系统文件
+.DS_Store
+Thumbs.db
